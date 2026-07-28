@@ -33,18 +33,30 @@
   <p class="sub">Gummy Fever · <code>com.sweetloop.gummyfever</code></p>
 
   <p>
-    O Gummy Fever pode ser jogado sem nenhuma conta. Se você vinculou uma conta Google para
-    proteger seu progresso, pode excluí-la a qualquer momento por um dos dois caminhos abaixo.
+    O Gummy Fever pode ser jogado sem nenhuma conta. Nesse caso <strong>nenhum progresso seu
+    sai do aparelho</strong>: existe apenas um identificador aleatório criado automaticamente
+    pelo Firebase Authentication, sem nome, e-mail ou dado de jogo associado, que serve só para
+    o jogo reconhecer suas compras. Como ele não está ligado a nenhuma informação sua, não
+    temos como localizá-lo a partir de um pedido — desinstalar o jogo encerra o uso dele no seu
+    aparelho.
+  </p>
+  <p>
+    Se você vinculou uma conta Google para proteger seu progresso, aí sim existe uma cópia na
+    nuvem, e você pode excluí-la a qualquer momento por um dos dois caminhos abaixo.
   </p>
 
   <h2>Dentro do jogo (imediato)</h2>
   <ol>
     <li>Abra o Gummy Fever</li>
-    <li>Toque em <strong>Perfil</strong> na tela inicial</li>
-    <li>No cartão da sua conta, toque em <strong>Excluir conta</strong></li>
-    <li>Confirme em <strong>Excluir de vez</strong></li>
+    <li>Toque na <strong>medalha do QI</strong>, no canto superior esquerdo da tela inicial —
+        ela abre o <strong>Perfil</strong></li>
+    <li>Toque no botão verde <strong>Conectado</strong> para abrir o cartão da sua conta</li>
+    <li>Toque em <strong>Excluir conta</strong> e confirme em <strong>Excluir de vez</strong></li>
   </ol>
-  <p>A exclusão acontece na hora, sem espera.</p>
+  <p>
+    A exclusão acontece na hora. Se fizer muito tempo desde o seu último login, o jogo pede que
+    você entre de novo antes de excluir — é uma exigência de segurança do Google.
+  </p>
 
   <h2>Por e-mail (sem o app instalado)</h2>
   <p>
@@ -69,7 +81,9 @@
   <ul>
     <li>
       O progresso gravado no próprio aparelho. Ele continua funcionando normalmente e você
-      segue jogando sem conta. Para removê-lo, basta desinstalar o jogo.
+      segue jogando sem conta vinculada — o jogo cria um novo identificador anônimo, usado só
+      para reconhecer suas compras. Para remover o progresso local, desinstale o jogo ou use
+      <strong>Perfil → ⚙ Opções → Apagar todo o progresso</strong>.
     </li>
     <li>
       Registros que a lei nos obriga a manter, quando houver, guardados apenas pelo prazo
@@ -79,8 +93,10 @@
 
   <p>
     Os dados são armazenados no Firebase Authentication e no Cloud Firestore, serviços do
-    Google, e a transmissão é criptografada.
+    Google, e a transmissão é criptografada. Detalhes completos na
+    <a href="./privacy.html">Política de Privacidade</a>.
   </p>
+  <p>Sweet Loop — Bruno Magni · <a href="mailto:brunogrezon@gmail.com">brunogrezon@gmail.com</a></p>
 
   <hr />
 
@@ -89,17 +105,30 @@
 
   <div lang="en">
     <p>
-      Gummy Fever can be played without any account. If you linked a Google account to protect
-      your progress, you can delete it at any time through either option below.
+      Gummy Fever can be played without any account. In that case <strong>none of your progress
+      leaves the device</strong>: there is only a random identifier created automatically by
+      Firebase Authentication, with no name, email or game data attached, used solely so the
+      game can recognise your purchases. Because it is not tied to any information about you,
+      we have no way to locate it from a request — uninstalling the game ends its use on your
+      device.
+    </p>
+    <p>
+      If you linked a Google account to protect your progress, then a cloud copy does exist and
+      you can delete it at any time through either option below.
     </p>
 
     <h3>In the game (immediate)</h3>
     <ol>
       <li>Open Gummy Fever</li>
-      <li>Tap <strong>Profile</strong> on the home screen</li>
-      <li>On your account card, tap <strong>Delete account</strong></li>
-      <li>Confirm with <strong>Delete for good</strong></li>
+      <li>Tap the <strong>IQ medal</strong> in the top-left corner of the home screen — it opens
+          your <strong>Profile</strong></li>
+      <li>Tap the green <strong>Connected</strong> button to open your account card</li>
+      <li>Tap <strong>Delete account</strong> and confirm with <strong>Delete for good</strong></li>
     </ol>
+    <p>
+      Deletion is immediate. If your last sign-in was a long time ago, the game asks you to sign
+      in again first — that is a Google security requirement.
+    </p>
 
     <h3>By email (no app needed)</h3>
     <p>
@@ -120,19 +149,23 @@
     <h3>What is not deleted</h3>
     <ul>
       <li>
-        The progress stored on your device. It keeps working and you can keep playing without
-        an account. To remove it, uninstall the game.
+        The progress stored on your device. It keeps working and you can keep playing without a
+        linked account — the game creates a new anonymous identifier, used only to recognise
+        your purchases. To remove local progress, uninstall the game or use
+        <strong>Profile → ⚙ Settings → Reset all progress</strong>.
       </li>
       <li>Records we are legally required to keep, for the required period only.</li>
     </ul>
 
     <p>
       Data is stored in Firebase Authentication and Cloud Firestore, both Google services, and
-      is encrypted in transit.
+      is encrypted in transit. Full details in our
+      <a href="./privacy.html">Privacy Policy</a>.
     </p>
+    <p>Sweet Loop — Bruno Magni · <a href="mailto:brunogrezon@gmail.com">brunogrezon@gmail.com</a></p>
   </div>
 
 </main>
-<footer>Gummy Fever · Atualizado em 21 de julho de 2026 / Last updated July 21, 2026</footer>
+<footer>Gummy Fever · Sweet Loop — Bruno Magni · Atualizado em 27 de julho de 2026 / Last updated July 27, 2026</footer>
 </body>
 </html>
